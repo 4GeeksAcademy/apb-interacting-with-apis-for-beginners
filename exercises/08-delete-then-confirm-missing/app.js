@@ -1,7 +1,13 @@
 async function solve(baseUrl) {
-  // Your code here
-  return null;
+  await fetch(`${baseUrl}/items/2`, {
+    method: "DELETE"
+  });
+
+  const response = await fetch(`${baseUrl}/items/2`);
+
+  const data = await response.json();
+
+  return data.error;
 }
 
-// Do not change anything below this line
 module.exports = solve;

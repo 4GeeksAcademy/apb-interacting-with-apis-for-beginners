@@ -1,7 +1,17 @@
 async function solve(baseUrl) {
-  // Your code here
-  return null;
+  const response = await fetch(`${baseUrl}/items/1`, {
+    method: "PATCH",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      done: true
+    })
+  });
+
+  const data = await response.json();
+
+  return data.data.item.done;
 }
 
-// Do not change anything below this line
 module.exports = solve;

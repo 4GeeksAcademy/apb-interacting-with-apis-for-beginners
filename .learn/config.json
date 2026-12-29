@@ -1,0 +1,434 @@
+{
+    "config": {
+        "port": 3000,
+        "os": "linux",
+        "editor": {
+            "mode": "extension",
+            "agent": "vscode",
+            "version": "5.0.420"
+        },
+        "dirPath": "./.learn",
+        "configPath": "learn.json",
+        "outputPath": ".learn/dist",
+        "publicPath": "/preview",
+        "publicUrl": "https://solid-sniffle-jrqxw9xvwx9w2q5r9-3000.app.github.dev",
+        "contact": "https://github.com/learnpack/learnpack/issues/new",
+        "language": "auto",
+        "autoPlay": true,
+        "projectType": "tutorial",
+        "grading": "isolated",
+        "exercisesPath": "./exercises",
+        "webpackTemplate": null,
+        "disableGrading": false,
+        "disabledActions": [],
+        "actions": [],
+        "entries": {
+            "html": "index.html",
+            "vanillajs": "index.js",
+            "react": "app.jsx",
+            "node": "app.js",
+            "python3": "app.py",
+            "java": "app.java"
+        },
+        "suggestions": {
+            "agent": "vscode"
+        },
+        "warnings": {},
+        "slug": "interacting-with-apis-for-beginners",
+        "title": {
+            "us": "API and Complex JSON Navigation",
+            "es": "API y Navegación de JSON Complejo"
+        },
+        "description": {
+            "us": "Practice RESTful API interactions with POST, PUT, PATCH, DELETE, and follow-up GET requests using JavaScript.",
+            "es": "Practica interacciones RESTful con APIs usando POST, PUT, PATCH, DELETE y consultas posteriores con GET en JavaScript."
+        },
+        "preview": "https://github.com/4GeeksAcademy/interacting-with-apis-for-beginners/blob/main/preview.png?raw=true",
+        "difficulty": "EASY",
+        "duration": 8,
+        "template_url": null,
+        "gitpod": true,
+        "technologies": [
+            "javascript",
+            "json",
+            "rest-api",
+            "fetch-api",
+            "HTTP",
+            "crud"
+        ],
+        "localhostOnly": false,
+        "delivery": {
+            "instructions": "",
+            "formats": [
+                "no_delivery"
+            ],
+            "regex": ""
+        },
+        "telemetry": {
+            "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id=3455"
+        },
+        "translations": []
+    },
+    "address": "https://solid-sniffle-jrqxw9xvwx9w2q5r9.github.dev",
+    "currentExercise": "08-delete-then-confirm-missing",
+    "exercises": [
+        {
+            "position": 0,
+            "path": "exercises/00-welcome",
+            "slug": "00-welcome",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": null,
+            "entry": null,
+            "title": "00-welcome",
+            "graded": false,
+            "files": [
+                {
+                    "path": "exercises/00-welcome/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/00-welcome/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                }
+            ],
+            "done": false
+        },
+        {
+            "position": 1,
+            "path": "exercises/01-post-create-item",
+            "slug": "01-post-create-item",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "exercises/01-post-create-item/app.js",
+            "title": "01-post-create-item",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/01-post-create-item/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/01-post-create-item/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/01-post-create-item/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/01-post-create-item/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/01-post-create-item/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        },
+        {
+            "position": 2,
+            "path": "exercises/02-post-create-item-with-fields",
+            "slug": "02-post-create-item-with-fields",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "app.js",
+            "title": "02-post-create-item-with-fields",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/02-post-create-item-with-fields/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/02-post-create-item-with-fields/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/02-post-create-item-with-fields/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/02-post-create-item-with-fields/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/02-post-create-item-with-fields/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        },
+        {
+            "position": 3,
+            "path": "exercises/03-put-replace-item",
+            "slug": "03-put-replace-item",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "app.js",
+            "title": "03-put-replace-item",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/03-put-replace-item/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/03-put-replace-item/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/03-put-replace-item/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/03-put-replace-item/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/03-put-replace-item/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        },
+        {
+            "position": 4,
+            "path": "exercises/04-patch-update-title",
+            "slug": "04-patch-update-title",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "app.js",
+            "title": "04-patch-update-title",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/04-patch-update-title/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/04-patch-update-title/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/04-patch-update-title/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/04-patch-update-title/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/04-patch-update-title/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        },
+        {
+            "position": 5,
+            "path": "exercises/05-patch-update-status",
+            "slug": "05-patch-update-status",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "app.js",
+            "title": "05-patch-update-status",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/05-patch-update-status/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/05-patch-update-status/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/05-patch-update-status/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/05-patch-update-status/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/05-patch-update-status/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        },
+        {
+            "position": 6,
+            "path": "exercises/06-delete-item-no-content",
+            "slug": "06-delete-item-no-content",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "app.js",
+            "title": "06-delete-item-no-content",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/06-delete-item-no-content/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/06-delete-item-no-content/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/06-delete-item-no-content/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/06-delete-item-no-content/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/06-delete-item-no-content/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        },
+        {
+            "position": 7,
+            "path": "exercises/07-post-then-get-by-id",
+            "slug": "07-post-then-get-by-id",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "app.js",
+            "title": "07-post-then-get-by-id",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/07-post-then-get-by-id/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/07-post-then-get-by-id/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/07-post-then-get-by-id/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/07-post-then-get-by-id/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/07-post-then-get-by-id/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        },
+        {
+            "position": 8,
+            "path": "exercises/08-delete-then-confirm-missing",
+            "slug": "08-delete-then-confirm-missing",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "node",
+            "entry": "app.js",
+            "title": "08-delete-then-confirm-missing",
+            "graded": true,
+            "files": [
+                {
+                    "path": "exercises/08-delete-then-confirm-missing/app.js",
+                    "name": "app.js",
+                    "hidden": false
+                },
+                {
+                    "path": "exercises/08-delete-then-confirm-missing/README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/08-delete-then-confirm-missing/README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/08-delete-then-confirm-missing/solution.hide.js",
+                    "name": "solution.hide.js",
+                    "hidden": true
+                },
+                {
+                    "path": "exercises/08-delete-then-confirm-missing/test.js",
+                    "name": "test.js",
+                    "hidden": true
+                }
+            ],
+            "done": true
+        }
+    ],
+    "bugsLink": null,
+    "videoSolutions": false,
+    "localhostOnly": false,
+    "session": 7859896716132806000
+}

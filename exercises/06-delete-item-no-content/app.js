@@ -1,7 +1,9 @@
 async function solve(baseUrl) {
-  // Your code here
-  return null;
+  const response = await fetch(`${baseUrl}/items/1`, {
+    method: "DELETE"
+  });
+
+  return response.status;
 }
 
-// Do not change anything below this line
 module.exports = solve;

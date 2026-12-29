@@ -1,0 +1,29 @@
+{
+  "00-welcome": {
+    "us": "00-welcome"
+  },
+  "01-post-create-item": {
+    "us": "01-post-create-item"
+  },
+  "02-post-create-item-with-fields": {
+    "us": "02-post-create-item-with-fields"
+  },
+  "03-put-replace-item": {
+    "us": "03-put-replace-item"
+  },
+  "04-patch-update-title": {
+    "us": "04-patch-update-title"
+  },
+  "05-patch-update-status": {
+    "us": "05-patch-update-status"
+  },
+  "06-delete-item-no-content": {
+    "us": "06-delete-item-no-content"
+  },
+  "07-post-then-get-by-id": {
+    "us": "07-post-then-get-by-id"
+  },
+  "08-delete-then-confirm-missing": {
+    "us": "08-delete-then-confirm-missing"
+  }
+}
